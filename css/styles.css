@@ -45,7 +45,7 @@ h1 {
   font-size: clamp(30px, 4vw, 46px);
   line-height: 1.15;
 }
-.titulo-destque {
+.titulo-destaque {
   color: var(--azul);
   font-weight: 800;
 }
@@ -122,11 +122,14 @@ textarea:focus-visible {
   font-size: 14px;
 }
 .cartoes {
+  margin: 0 auto;
   display: flex;
-  flex-wrap: nowrap;
-  /* A COMPLETAR: organização, alinhamento e espaçamento conforme o enunciado. */
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: start;
+  gap: 1rem;
 }
-.cartao {
+.cartao {   
   width: 280px;
   min-width: 240px;
   max-width: 280px;
