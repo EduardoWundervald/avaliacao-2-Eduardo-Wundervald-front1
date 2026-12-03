@@ -122,11 +122,15 @@ textarea:focus-visible {
   font-size: 14px;
 }
 .cartoes {
+  margin: 0 auto;
   display: flex;
-  flex-wrap: nowrap;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: start;
+  gap: 1rem;
   /* A COMPLETAR: organização, alinhamento e espaçamento conforme o enunciado. */
 }
-.cartao {
+.cartao {   
   width: 280px;
   min-width: 240px;
   max-width: 280px;
