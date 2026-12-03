@@ -128,7 +128,6 @@ textarea:focus-visible {
   justify-content: center;
   align-items: start;
   gap: 1rem;
-  /* A COMPLETAR: organização, alinhamento e espaçamento conforme o enunciado. */
 }
 .cartao {   
   width: 280px;
